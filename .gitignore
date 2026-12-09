@@ -1,0 +1,4 @@
+dist/
+*.exe
+*.log
+*.log.1

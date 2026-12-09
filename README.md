@@ -145,7 +145,11 @@ die große Ausnahme bleiben. Wer ein fremdes Stammzertifikat annimmt, erlaubt
 dessen Aussteller, sich gegenüber dem eigenen PC als beliebige Webseite
 auszugeben, also auch als Bank, Mailanbieter oder Shop, ohne dass der Browser
 warnt. Genau das nutzen Betrüger und Schadprogramme: Sie fordern mit plausiblen
-Begründungen dazu auf, „nur kurz“ ein Zertifikat zu bestätigen. Bei der Brücke
+Begründungen dazu auf, „nur kurz“ ein Zertifikat zu bestätigen. Wie überzeugend
+solche Vorwände klingen, zeigt die
+[Mimikama-Warnung vom 02.12.2026](https://www.mimikama.org/warnradar/hanseatic-bank-sicherheitsupdate-falle/)
+vor gefälschten „Sicherheitsupdate“-Mails im Namen der Hanseatic Bank (dort zielen
+die Betrüger auf die Zugangsdaten, das Muster ist dasselbe). Bei der Brücke
 ist das Risiko begrenzt (siehe Tabelle), die Windows-Abfrage beim Installieren
 sieht aber genauso aus wie bei einem gefährlichen Zertifikat. Bestätige so eine
 Abfrage deshalb nie, nur weil ein Programm oder eine Anleitung es verlangt,

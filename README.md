@@ -111,6 +111,18 @@ KI-Unterstützung geschrieben und vom Autor getestet. Ein unabhängiges
 Sicherheitsaudit gibt es nicht. Der Quelltext ist kurz (ca. 600 Zeilen Go, nur
 Standardbibliothek). Lies ihn oder lass ihn lesen, wenn du unsicher bist.
 
+**Keine Gewohnheit daraus machen:** Ein Stammzertifikat zu installieren sollte
+die große Ausnahme bleiben. Wer ein fremdes Stammzertifikat annimmt, erlaubt
+dessen Aussteller, sich gegenüber dem eigenen PC als beliebige Webseite
+auszugeben, also auch als Bank, Mailanbieter oder Shop, ohne dass der Browser
+warnt. Genau das nutzen Betrüger und Schadprogramme: Sie fordern mit plausiblen
+Begründungen dazu auf, „nur kurz“ ein Zertifikat zu bestätigen. Bei der Brücke
+ist das Risiko begrenzt (siehe Tabelle), die Windows-Abfrage beim Installieren
+sieht aber genauso aus wie bei einem gefährlichen Zertifikat. Bestätige so eine
+Abfrage deshalb nie, nur weil ein Programm oder eine Anleitung es verlangt,
+sondern nur, wenn du genau weißt, woher das Zertifikat kommt und wofür es gilt.
+Das gilt auch für diese Anleitung.
+
 ## Herkunft der Exe
 
 Die Exe in den Releases wird **automatisch von GitHub** aus genau diesem Quelltext

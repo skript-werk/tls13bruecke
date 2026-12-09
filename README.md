@@ -111,6 +111,12 @@ KI-Unterstützung geschrieben und vom Autor getestet. Ein unabhängiges
 Sicherheitsaudit gibt es nicht. Der Quelltext ist kurz (ca. 600 Zeilen Go, nur
 Standardbibliothek). Lies ihn oder lass ihn lesen, wenn du unsicher bist.
 
+**Empfehlung vor der Installation:** Lass den Quelltext von jemandem
+durchsehen, dem du vertraust, oder gib ihn einer KI deiner Wahl zur Prüfung.
+Es geht schließlich um dein Geld, deine Bankzugänge und darum, wem du bei
+deinen Abrufen vertraust. Der Quelltext ist kurz genug, dass so eine Prüfung
+machbar ist.
+
 **Keine Gewohnheit daraus machen:** Ein Stammzertifikat zu installieren sollte
 die große Ausnahme bleiben. Wer ein fremdes Stammzertifikat annimmt, erlaubt
 dessen Aussteller, sich gegenüber dem eigenen PC als beliebige Webseite

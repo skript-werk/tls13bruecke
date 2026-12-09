@@ -18,9 +18,22 @@ Macht den **Hanseatic-Bank-Abruf in Banking4 unter Windows 10** wieder möglich.
 
 Seit Januar 2026 nimmt die Hanseatic Bank (`meine.hanseaticbank.de`,
 `connecthb.hanseaticbank.de`) nur noch Verbindungen mit **TLS 1.3** an.
-Banking4 nutzt die TLS-Funktion von Windows, und **Windows 10 kann kein TLS 1.3**.
-Browser wie Firefox und Chrome bringen ihre eigene TLS-Technik mit, deshalb geht es
-dort. Subsembly empfiehlt das Update auf Windows 11.
+Banking4 nutzt die TLS-Funktion von Windows (Schannel), und **Windows 10 kann kein
+TLS 1.3**. Microsoft rüstet das dort auch nicht mehr nach.
+
+**Warum geht es dann im Browser?** Browser verlassen sich nicht auf die
+TLS-Funktion von Windows, sondern bringen ihre eigene mit: Chrome und Edge nutzen
+BoringSSL von Google, Firefox nutzt NSS von Mozilla. Deshalb können sie auch unter
+Windows 10 TLS 1.3 und öffnen die Hanseatic-Seite ohne Probleme. Banking4 dagegen
+ist auf das angewiesen, was Windows 10 bereitstellt.
+
+**Genau das ist die Idee der Brücke:** Sie übersetzt zwischen den Protokollen und
+bringt dafür, wie ein Browser, ihre eigene TLS-Technik mit. Hier ist das die
+TLS-Bibliothek der Programmiersprache Go (von Google entwickelt, Open Source). Zur
+Bank spricht die Brücke damit TLS 1.3, zu Banking4 das TLS 1.2, das Windows 10
+beherrscht.
+
+Subsembly empfiehlt das Update auf Windows 11.
 
 ## Wie funktioniert die Brücke?
 

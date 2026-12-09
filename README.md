@@ -14,6 +14,16 @@ Macht den **Hanseatic-Bank-Abruf in Banking4 unter Windows 10** wieder möglich.
 - Banking4 (Windows) mit einem Konto der Hanseatic Bank (Screen-Scraper)
 - Fehlermeldung beim Abruf: *„Es konnte kein geschützter SSL/TLS-Kanal erstellt werden“*
 
+**Andere Programme (ungetestet):** Die Brücke ist nicht auf Banking4
+beschränkt. Sie kann jedem Windows-10-Programm helfen, das die TLS-Funktion von
+Windows nutzt und die Proxy-Einstellungen von Windows beachtet. Ein Kandidat ist
+der **Lexware FinanzManager**, der bei der Hanseatic unter Windows 10 mit
+*„Verarbeitung nicht möglich (9010) / Es ist ein technischer Fehler aufgetreten
+(9210)“* bzw. *WebException-Status 10* scheitert. Ausprobiert ist das noch nicht.
+Wenn du es testest, gib bitte Rückmeldung, ob es funktioniert hat oder nicht, am
+besten als [Issue](https://github.com/skript-werk/tls13bruecke/issues) mit
+Programm, Version und Ergebnis.
+
 ## Warum passiert das?
 
 Seit Januar 2026 nimmt die Hanseatic Bank (`meine.hanseaticbank.de`,
@@ -165,6 +175,8 @@ Windows 10 Pro 22H2, Banking4 Home 9.4.2.9830, Dezember 2026:
   `connecthb.hanseaticbank.de`, die Anmeldung läuft bis zur 2FA-Abfrage.
 - Die Bank verhandelt TLS 1.3 (`TLS_AES_128_GCM_SHA256`), Banking4 TLS 1.2.
 - **Vollständiger Umsatzabruf: noch offen.**
+
+Andere Programme: noch keine Rückmeldungen.
 
 ## Support
 

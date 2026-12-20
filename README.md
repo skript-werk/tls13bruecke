@@ -176,9 +176,10 @@ ausführen. Ergebnis: `dist\TLS13Bruecke.exe`.
 
 Windows 10 Pro 22H2, Banking4 Home 9.4.2.9830, Dezember 2026:
 - Banking4 verbindet sich über die Brücke mit `meine.` und
-  `connecthb.hanseaticbank.de`, die Anmeldung läuft bis zur 2FA-Abfrage.
+  `connecthb.hanseaticbank.de`.
 - Die Bank verhandelt TLS 1.3 (`TLS_AES_128_GCM_SHA256`), Banking4 TLS 1.2.
-- **Vollständiger Umsatzabruf: noch offen.**
+- **Vollständiger Umsatzabruf mit Anmeldung und zweitem Faktor: erfolgreich**
+  (20.12.2026).
 
 Andere Programme: noch keine Rückmeldungen.
 
